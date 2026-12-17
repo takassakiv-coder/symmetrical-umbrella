@@ -1,2 +1,0 @@
-# symmetrical-umbrella
-Primeira Calculadora
